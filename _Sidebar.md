@@ -1,3 +1,1 @@
-Test
-Test1
-Test2
+Oh! So thats what a sidebar is...

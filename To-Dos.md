@@ -5,3 +5,5 @@ Upcoming features that need to be implemented
 - [ ] Fortify Signup Forms
 - [ ] Fix CSS/Actually decide on a style
 - [ ] Tags For Posts
+- [ ] Edit Profiles
+

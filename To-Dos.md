@@ -2,8 +2,10 @@ Upcoming features that need to be implemented
 
 - [ ] Emails For Signup
 - [ ] Gallery Pages
-- [ ] Fortify Signup Forms
+- [X] Fortify Signup Forms
 - [ ] Fix CSS/Actually decide on a style
 - [ ] Tags For Posts
-- [ ] Edit Profiles
+- [X] Edit Profiles
+- [ ] 404 Page
+- [X] Date Joined to User Profile 
 
